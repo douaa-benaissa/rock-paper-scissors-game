@@ -1,0 +1,74 @@
+body{
+  background-image: url('../assets/images/38402160\ Peaceful\ Valley.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center center;
+  padding: 0;
+  margin: 0;
+  font-family: "PixelPurl", sans-serif;
+}
+
+@font-face {
+  font-family: "PixelPurl";
+  src: url(../assets/fonts/pixelpurl/PixelPurl.ttf);
+
+}
+
+.bigTextContainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 11%; 
+}
+
+.titleGame{
+  font-size: 80px;
+  font-weight: bold;
+  margin: 0px; 
+  padding: 0px; 
+}
+
+.smallContainer{
+  display: flex;
+  justify-content: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0px ; 
+  padding: 0px; 
+}
+
+.startGame{
+  margin: 0px; 
+  padding: 0px; 
+  font-size: 60px;
+  margin-top: 10% ; 
+  color: #68685C; 
+}
+
+.helpContainer{
+  display: flex; 
+  flex-direction: row;
+  margin: 0px; 
+  padding: 0px;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+}
+
+.texthelp{
+  font-size: 55px; 
+  margin-top: 10%; 
+  color: #68685C;
+  margin: 0px; 
+  padding: 0px;
+  text-align: right;
+}
+.qestionIcon{
+  margin: 0px; 
+  padding: 0px;
+  height: fit-content;
+  width: fit-content;
+  object-position: left;
+}
