@@ -15,18 +15,50 @@
       Rock Paper Scissors 
     </p>
     <div class="smallContainer">
-      <p class="startGame">
+      <a href="startGame.html" class="startGame">
         Start Game
-      </p>
-      <div class="helpContainer">
+      </a>
+      <button class="helpContainer" onclick="openPopup()">
         <div class="texthelp">
           Help
         </div>
         <div class="questionIcon"> 
           <img src="assets/images/question icon.png" alt="question icon" >
         </div>
+      </button>
+    </div>
+
+    
+  </div>
+
+
+  <div id="popup" class="popupContianer" >
+
+    <div class="popupRule">
+      <div class="popupTitleContainer">
+        <p class="popupTitle">
+          Rules
+        </p>
+      </div>
+      <div class="popupClose" id="closepopup" onclick="closePopup()">
+        <p class="popupCloseX">X</p>
       </div>
     </div>
+
+    <div class="subtextPopContainer">
+      <div class="rule">
+        Rock crushes Scissors <br>
+        Paper covers Rock <br>
+        Scissors cuts Paper <br>
+      </div >
+      <div class="rule">
+        You <span class="vsStyle">VS</span> Robot
+      </div>
+      <div class="rule">
+        Pick your move and face off!
+      </div>
+    </div>
+
   </div>
 </body>
 </html>
