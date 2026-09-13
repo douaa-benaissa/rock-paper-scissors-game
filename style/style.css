@@ -7,6 +7,24 @@ body{
   padding: 0;
   margin: 0;
   font-family: "PixelPurl", sans-serif;
+  transition: background-image 1s ease-in-out;
+}
+
+body.night{
+  background-image: url('../assets/images/night-landcape.png');
+  color: blanchedalmond;
+}
+
+body.sunrise{
+  background-image: url('../assets/images/morning-landscape.png');
+}
+
+body.sunset{
+  background-image: url('../assets/images/sunset-landscape.png');
+}
+
+body.morning{
+  background-image: url('../assets/images/morning-landscape.png');
 }
 
 @font-face {
@@ -167,4 +185,71 @@ body{
   margin-top: -150px; 
   padding: 0px; 
   display: none;
+}
+
+.titleStartContainer{
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  align-items: center;
+  margin-top: 3%;
+}
+
+.titleStartGame{
+  font-size: 50px;
+  margin-right: 20%;
+  margin-left: 23%;
+
+}
+
+
+.exitBtn{
+  background-color: #B41819;
+  cursor: pointer;
+  font-family: "PixelPurl", sans-serif;
+  border-style: solid;
+  border-radius: 20px;
+  border-width: 2px;
+  font-size: 30px;
+}
+
+.exitBtn:hover{
+  background-color: #eb5959 ;
+}
+
+.rpsContainer{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 0px; 
+  padding: 0px; 
+}
+
+.robotRest, .humanRest{
+  object-fit: cover;
+  height: 40%;
+  width: 40%;
+}
+
+.robotRest{
+  flex: 1; 
+}
+
+.fightText{
+  font-size: 50px;
+}
+
+.humanRest{
+  flex: 1; 
+  align-items: right;
+}
+
+.rpsIcons{
+  margin: 0px; 
+  padding: 0px; 
+  margin-top: -10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
 }
