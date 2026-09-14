@@ -12,6 +12,8 @@ body{
 body.night{
   background-image: url('../assets/images/night-landcape.png');
   color: blanchedalmond;
+  background-color: blanchedalmond; 
+
 }
 
 body.sunrise{
@@ -20,6 +22,7 @@ body.sunrise{
 
 body.sunset{
   background-image: url('../assets/images/sunset-landscape.png');
+  background-color: #D18451; 
 }
 
 body.morning{
@@ -187,6 +190,8 @@ body.morning{
 }
 
 .titleStartContainer{
+
+  padding: 0px; 
   display: flex;
   flex-direction: row;
   justify-content: center; 
@@ -195,7 +200,7 @@ body.morning{
 }
 
 .titleStartGame{
-  font-size: 50px;
+  font-size: 70px;
   margin-right: 20%;
   margin-left: 23%;
 
@@ -210,6 +215,9 @@ body.morning{
   border-radius: 20px;
   border-width: 2px;
   font-size: 30px;
+  padding: 2%; 
+  padding-top: 0.4%; 
+  padding-bottom: 0.4%;
 }
 
 .exitBtn:hover{
@@ -232,23 +240,96 @@ body.morning{
 
 .robotRest{
   flex: 1; 
+  margin-right: 2%;
+
 }
 
 .fightText{
-  font-size: 50px;
+  font-size: 60px;
+  margin-left: 4%; 
+  color: #B75B18; 
+  box-shadow: inset;
+  flex: 1; 
 }
 
 .humanRest{
+  margin-left: 2%;
   flex: 1; 
-  align-items: right;
 }
 
 .rpsIcons{
   margin: 0px; 
   padding: 0px; 
-  margin-top: -10%;
+  margin-top: -6%;
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  column-gap: 4%;
 }
+
+.rpsImage1,.rpsImage2, .rpsImage3{
+  background-color: #D18451; 
+  border-radius: 3Px;
+  height: 80px; 
+  width: 80px; 
+  border-radius: 100px;
+}
+
+.rpsImage1:hover{
+  background-color: #d06b27;
+  cursor: pointer; 
+}
+.rpsImage2:hover{
+  background-color: #d06b27;
+  cursor: pointer; 
+}
+.rpsImage3:hover{
+  background-color: #d06b27;
+  cursor: pointer; 
+}
+
+.scoreRow{
+  position: static ;
+  margin: 0px; 
+  padding: 0px; 
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  column-gap: 340px;
+  margin-top: -6%; 
+}
+
+.resultButtons{
+  display: flex;
+  flex-direction: row; 
+  align-items: center;
+  justify-content: center;
+  position: static;
+  margin-top: -7%; 
+  column-gap: 60px;
+}
+
+#restartBtn , #continueBtn{
+  background-color: #D89702;
+  cursor: pointer;
+  font-family: "PixelPurl", sans-serif;
+  border-style: solid;
+  border-radius: 20px;
+  border-width: 2px;
+  font-size: 30px;
+  padding: 2%; 
+  padding-top: 0.4%; 
+  padding-bottom: 0.4%;
+}
+
+#continueBtn:hover{
+  background-color: #c69f45 ;
+}
+
+#restartBtn:hover{
+  background-color: #c69f45 ;
+}
+
