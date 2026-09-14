@@ -16,20 +16,34 @@
       Exit 
     </button>
   </div>
-  
+
   <div class="rpsContainer">
-    <img src="assets/images/robot-rest.png" alt="robot hand in rest mode" class="robotRest">
-    <p class="fightText">
+    <img src="assets/images/robot-rest.png" alt="robot hand in rest mode" class="robotRest" id="robotHand">
+    <p class="fightText" id="statusText">
       FIGHT !
     </p>
-    <img src="assets/images/hand-rest.png" alt="human hand in rest mode" class="humanRest">
+    <img src="assets/images/hand-rest.png" alt="human hand in rest mode" class="humanRest" id="humanHand">
   </div>
 
   <div class="rpsIcons">
-    <img src="assets/images/ROCK.png" alt="rock in pixel art">
-    <img src="assets/images/PAPER.png" alt="paper in pixel art">
-    <img src="assets/images/SCISSORS.png" alt="scissors in pixel art">
-
+    <img src="assets/images/ROCK.png" alt="rock in pixel art" class="rpsImage1" data-choice="rock">
+    <img src="assets/images/PAPER.png" alt="paper in pixel art" class="rpsImage2" data-choice="paper">
+    <img src="assets/images/SCISSORS.png" alt="scissors in pixel art" class="rpsImage3" data-choice="scissors">
   </div>
+
+  <div class="scoreRow">
+    <p id="computerScore">Computer : 00</p>
+    <p>
+
+    </p>
+    <p id="userScore">You : 00</p>
+  </div>
+  
+  <div class="resultButtons" id="resultButtons" style="display: none;">
+    <button id="restartBtn">Restart</button>
+    <button id="continueBtn">Continue</button>
+  </div>
+
+
 </body>
 </html>
